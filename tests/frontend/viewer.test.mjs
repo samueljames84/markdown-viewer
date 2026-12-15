@@ -102,6 +102,8 @@ test('full renderer supports extensions, sanitized HTML, math and diagrams offli
   page.on('pageerror', e => errors.push(String(e)));
   await page.evaluate(() => window.receive({ type:'tabs', tabs:[{id:2,name:'features.md',display:'features.md',scroll:0}],active:2,theme:'dark',colors:['#fffFFF','#2864b4'],zoom:100 }));
   await page.locator('#content .mermaid svg').waitFor({ timeout: 30000 });
+  assert.equal(await page.locator('#content h1').first().evaluate(node => getComputedStyle(node).borderBottomStyle), 'solid');
+  assert.equal(await page.locator('#content h2').first().evaluate(node => getComputedStyle(node).borderBottomStyle), 'none');
   assert.ok(await page.locator('#content .katex').count() >= 2);
   for (const selector of ['table', 's', 'ins', 'mark', 'sub', 'sup', 'dl', 'abbr', '.footnotes', '.toc', '.hljs-keyword']) assert.ok(await page.locator(`#content ${selector}`).count(), selector);
   assert.equal(await page.locator('#content script,#content [contenteditable],#content input:not([type=checkbox])').count(), 0);

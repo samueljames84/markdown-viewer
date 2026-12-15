@@ -35,7 +35,8 @@ footer { display:flex;gap:12px;align-items:center;border-top:1px solid var(--bor
 #path { flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
 #notice { color:var(--muted);max-width:45%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis; }
 #content > :first-child { margin-top:0; }
-#content h1,#content h2 { border-bottom:1px solid var(--border);padding-bottom:.2em; }
+#content h1,#content h2 { padding-bottom:.2em; }
+#content h1 { border-bottom:1px solid var(--border); }
 #content h1 { font-size:2em; } #content h2 { font-size:1.55em; }
 #content a { color:var(--link);text-decoration:none; } #content a:hover { text-decoration:underline; }
 #content img { max-width:100%;height:auto; }
