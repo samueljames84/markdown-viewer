@@ -88,6 +88,7 @@ sub/superscript, insertion, marking, definitions, abbreviations, emoji, unique
 heading anchors and `[toc]`. Leading YAML front matter is hidden, never executed.
 Inline HTML is sanitized. KaTeX renders `$...$`/`$$...$$`; Mermaid renders fenced
 `mermaid` blocks; highlight.js handles named fenced code languages.
+Only Heading 1 has a separator line; Heading 2 and lower have none.
 
 Optional renderers load only when needed. One rendering worker parses Markdown,
 math and highlighting off the UI thread; sanitized HTML is inserted in batches.
