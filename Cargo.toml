@@ -1,6 +1,6 @@
 [package]
 name = "mdviewer"
-version = "1.2.0"
+version = "0.1.2"
 edition = "2024"
 description = "Portable, offline, view-only Markdown viewer for Windows"
 license = "MIT"

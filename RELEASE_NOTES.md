@@ -1,6 +1,6 @@
-# MdViewer v1.2.0
+# MdViewer v0.1.2
 
-## Highlights
+## What's new since v0.1.1
 
 - **Heading separator fix:** Standard Markdown Heading 1 (`#`) retains its
   separator line. Heading 2 (`##`) and other heading levels render without one.
